@@ -1,0 +1,8 @@
+numpy
+opencv-python
+scikit-image
+scikit-learn
+joblib
+mss
+matplotlib  # opcional: só para calibrate_geometry --plot
+pytest      # opcional: testes
